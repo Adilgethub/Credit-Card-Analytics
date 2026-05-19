@@ -40,7 +40,7 @@ and Power BI for interactive visualization.
 - Window function LAG() for week on week revenue change
 
 ## Screenshots
-![Transaction Overview](Screenshots/page1_transaction_overview.png)
-![Customer Behavior](Screenshots/page2_customer_behavior.png)
-![Fraud & Risk Flags](Screenshots/page3_fraud_risk_flags.png)
-![Weekly KPI Trends](Screenshots/page4_weekly_kpi_trends.png)
+![Transaction Overview](screenshots/page1_transaction_overview.jpg)
+![Customer Behavior](screenshots/Page2_Customer_Behavior.jpg)
+![Fraud & Risk Flags](screenshots/Page3_Fraud_and_risk_Flags.jpg)
+![Weekly KPI Trends](screenshots/page4_weekly_KPI_trends.jpg)
